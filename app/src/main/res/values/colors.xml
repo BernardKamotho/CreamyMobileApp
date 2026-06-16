@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+
+    <color name="brand_pink">#FF6B8B</color>     <!-- Accent/Button color -->
+    <color name="creamy_bg">#FFFDF9</color>      <!-- Off-white creamy background -->
+    <color name="text_dark">#2B2B2B</color>      <!-- Dark slate text -->
+    <color name="text_muted">#666666</color>     <!-- Muted grey text -->
+</resources>
